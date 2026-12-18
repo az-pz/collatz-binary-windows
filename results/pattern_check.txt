@@ -1,0 +1,11 @@
+Cycle and repetition inequalities passed.
+New residue counts by depth: [1, 1, 0, 1, 0, 4, 17, 0, 64, 0, 296, 1486, 0, 6343, 0, 31973, 0, 170923]
+Reverse-merge limit between 0.480279031 and 0.489408077 (rounded).
+Expanding branch example: [218, 327, 368, 552, 828, 1242, 1863, 2096, 3144, 4716, 7074, 10611]
+Initial rises, starts, smaller start by peak, by turn: 1 16384 7919 12152
+Initial rises, starts, smaller start by peak, by turn: 2 8192 3956 6074
+Initial rises, starts, smaller start by peak, by turn: 3 4096 1985 3043
+Initial rises, starts, smaller start by peak, by turn: 4 2048 989 1518
+Initial rises, starts, smaller start by peak, by turn: 5 1024 495 761
+Initial rises, starts, smaller start by peak, by turn: 6 512 248 378
+Initial rises, starts, smaller start by peak, by turn: 7 256 125 189

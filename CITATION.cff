@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this edition, its proofs or its test results."
+type: software
+title: "Finite binary windows in Collatz dynamics: proofs and reproducibility scripts"
+authors:
+  - given-names: Ariz
+    family-names: Zubair
+date-released: "2026-12-18"
+repository-code: "https://github.com/az-pz/collatz-binary-windows"
+preferred-citation:
+  type: report
+  title: "Finite binary windows in Collatz dynamics: cycle rotations, automatic comparisons and sparse inputs"
+  authors:
+    - given-names: Ariz
+      family-names: Zubair
+  year: 2026
+  url: "https://github.com/az-pz/collatz-binary-windows/blob/main/paper/collatz.pdf"

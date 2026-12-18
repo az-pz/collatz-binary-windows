@@ -1,0 +1,41 @@
+\phantomsection
+\addcontentsline{toc}{section}{Verification record}
+\section*{Verification record}
+\noindent{\sffamily\footnotesize\bfseries\color{Accent}GITHUB EDITION\quad / \quad ADDITIONAL MATERIAL}
+
+\noindent This appendix accompanies the GitHub edition by Ariz Zubair. It is separate from the accepted rStation manuscript. The repository contains the full transcripts and the programs that produced them.
+
+\subsection*{Formal results}
+The Lean kernel replay covered 27 project modules. The axiom audit covered 53 named statements and reported only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. Lean4Lean and Nanoda accepted the same export, including the dependencies of those statements. The checkers count internal declarations differently.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Xrl@{}}
+\toprule
+\textbf{Check} & \textbf{Count} & \textbf{Outcome} \\
+\midrule
+Project modules replayed & 27 & Passed \\
+Named theorem closures exported & 53 & Passed \\
+Declarations reported by Lean4Lean & 29,240 & Accepted \\
+Declarations reported by Nanoda & 30,795 & Accepted \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection*{Finite arithmetic and examples}
+The independent Python calculation in \texttt{checks/paper\_check.py} encloses the logarithms with rational numbers. For the moderate-period case of Corollary 2, the upper bounds for the period are 207,515,000,000 for at most 44 mismatches and 208,998,000,000 for at most 84 at a half-turn. Both are below 217,000,000,000. The calculation checks the large-period slopes and endpoints as well; it does not establish the external hypotheses.
+
+The same program checks the record bijection at all 13 possible splits of a 12-bit word, for all 4,096 residues. It also checks the affine lift for \(u=7\), a pair of coalescing paths and the all-ones exceptions for \(1\leq m\leq64\). These are examples, not substitutes for the general proofs.
+
+\subsection*{Separate exploratory experiments}
+The four-bit suffix test certified 254,473 of 262,144 odd 20-bit starts at their first smaller odd iterate. A miss means that the test was inconclusive, not that the orbit failed to descend. The earlier residue and reverse-path calculations are recorded separately. Neither experiment is a premise of the paper.
+
+\subsection*{Reproduction}
+From the \href{https://github.com/az-pz/collatz-binary-windows}{repository root}, run the commands below with the prerequisites in the README. The first compares all three Python outputs with the saved reports. The second replays the formal verification. The third rebuilds this PDF directly from the LaTeX sources.
+
+\begin{small}
+\begin{verbatim}
+python reproduce.py checks
+python reproduce.py lean
+python reproduce.py pdf
+\end{verbatim}
+\end{small}

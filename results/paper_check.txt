@@ -1,0 +1,8 @@
+PASS: rational log bounds, U/V separation and period arithmetic.
+PASS: all shifts, D <= 44: moderate cap 207,515,000,000; large-period comparison.
+PASS: half-turn, D <= 84: moderate cap 208,998,000,000; large-period comparison.
+Conditional on the paper's external inputs; no large-scale verification is repeated.
+PASS: four-fifths exponent from 500 S_m <= 251 m for m >= 400.
+PASS: all 4096 residues, all 13 record splits and affine lift with u=7.
+PASS: 6028 and 6029 meet at 3392 after 4 steps and reach 5 after 15.
+PASS: all-ones exceptions at input exhaustion for 1 <= m <= 64.
